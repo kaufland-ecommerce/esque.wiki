@@ -1,4 +1,6 @@
 Welcome to the esque wiki!
 Select one of the links below:
 
-* [Overview and scope](_overview)
+* [Overview and scope](1.-Overview)
+* [Features](1.-Features)
+* [Release notes](3.-)
